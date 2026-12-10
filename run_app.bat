@@ -1,0 +1,6 @@
+@echo off
+echo Installing required packages...
+pip install -r requirements.txt
+echo Starting House Price Prediction Streamlit App...
+streamlit run app/app.py
+pause
